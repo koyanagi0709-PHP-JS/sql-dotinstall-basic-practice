@@ -1,0 +1,29 @@
+## 整数
+TINYINT -128～127
+INT -21億～21億
+BIGINT -922京～922京
+
+TINYINT UNSIGNED 0～255
+INT UNSIGNED 0～42億
+BIGINT UNSIGNED 0～1844京
+
+### 実数
+DECIMAL 固定小数点
+FLOAT 浮動小数点
+DOUBLE 浮動小数点（高精度）
+
+## 文字
+VARCHAR(長さ) 可変長　0～255文字
+CHAR(長さ) 固定長 0～65535文字
+TEXT 長文 それ以上
+ENUM 特定の文字列から１つ
+SET 特定の文字列から複数
+
+## 真偽値
+BOOL TURE/FALSE 1/0
+
+## 日付
+DATE 日付
+TIME 時刻
+DATETIME 日時
+TIMESTAMP

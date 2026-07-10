@@ -1,0 +1,5 @@
+データの表があり
+・列はカラム
+・行はレコード
+
+SQL(Structured Query Language)と呼ぶ

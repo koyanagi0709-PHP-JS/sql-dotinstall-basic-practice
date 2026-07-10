@@ -14,3 +14,10 @@ INSERT INTO posts (message, likes) VALUES
   ('Danke', 8);
   
   -- + - * / %
+  
+  SELECT likes * 500 / 3 AS bonus,
+  FLOOR(likes * 500 / 3) AS floor, -- 切り下げ
+  CEIL(likes * 500 / 3) AS ceil, -- 切り上げ
+--   ROUND(likes * 500 / 3) AS round -- 四捨五入
+  ROUND(likes * 500 / 3,2) AS round -- 四捨五入
+  FROM posts;
